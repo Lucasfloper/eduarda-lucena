@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171219">
+<meta name="description" content="Um pequeno presente feito com carinho para Eduarda Lucena.">
+<title>Eduarda Lucena ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+:root{--bg:#171219;--panel:#261d28;--panel2:#302330;--pink:#e8a5b8;--pink2:#c77f99;--cream:#fff4ef;--muted:#c9b8c2;--line:#ffffff18}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 18% 12%,#8a4d6635,transparent 42%),radial-gradient(ellipse at 86% 78%,#6d4b7930,transparent 42%)}
+.noise{position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.1;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E")}
+main{width:min(760px,90%);margin:auto}.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;padding:55px 0}
+.hero-inner{max-width:620px;animation:rise .9s ease both}.eyebrow,.section-label{font-size:.67rem;letter-spacing:.22em;text-transform:uppercase;color:var(--pink);font-weight:700}
+h1,h2,.serif{font-family:'Playfair Display',serif;font-weight:500}h1{font-size:clamp(3rem,10vw,6.3rem);line-height:.98;letter-spacing:-.045em;margin:23px 0 18px}h1 span{display:block;color:var(--pink);font-style:italic;font-size:.78em;margin-top:10px}
+.lead{color:var(--muted);line-height:1.85;font-size:1rem;max-width:490px;margin:0 auto}
+.btn{border:0;border-radius:99px;padding:13px 21px;background:var(--pink);color:#2c1b26;font:700 .88rem 'DM Sans';cursor:pointer;transition:.2s;box-shadow:0 8px 28px #e8a5b826}.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn.outline{background:transparent;color:var(--cream);border:1px solid #e8a5b87a;box-shadow:none}.hero .btn{margin-top:30px}.hint{display:block;color:#a995a2;font-size:.75rem;margin-top:15px}
+.star{position:absolute;color:#e8a5b880;animation:twinkle 3.4s infinite}.a{left:10%;top:23%;font-size:20px}.b{right:12%;top:29%;font-size:15px;animation-delay:1s}.c{left:19%;bottom:17%;font-size:13px;animation-delay:2s}.d{right:17%;bottom:20%;font-size:21px;animation-delay:.6s}
+@keyframes twinkle{50%{opacity:.22;transform:scale(.7) rotate(30deg)}}@keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+section{padding:34px 0}.card{background:linear-gradient(145deg,#302330,#211a25);border:1px solid #e8a5b82b;border-radius:25px;padding:clamp(23px,6vw,39px);box-shadow:0 22px 70px #0003}
+h2{font-size:clamp(1.8rem,6vw,2.55rem);margin:11px 0 17px}.letter p{color:#e9dce2;line-height:1.9;margin:0 0 13px;font-size:.97rem}.signature{font:italic 1.4rem 'Playfair Display';color:var(--pink);margin-top:20px}
+.music-card{position:relative;overflow:hidden;margin-top:24px;padding:22px;background:linear-gradient(135deg,#3b2938,#211a27);border:1px solid #e8a5b83b;border-radius:22px;text-align:left}
+.music-top{display:flex;align-items:center;gap:15px}.cover{width:72px;height:72px;flex:0 0 72px;border-radius:17px;background:radial-gradient(circle at 50% 50%,#241822 0 9%,#e8a5b8 10% 13%,transparent 14%),conic-gradient(from 20deg,#63394f,#d58ba5,#39263d,#b87591,#63394f);display:grid;place-items:center;box-shadow:0 8px 24px #0005;position:relative}.cover:after{content:"♡";font:25px 'Playfair Display';color:#fff0f4;text-shadow:0 1px 8px #0008}
+.track{flex:1;min-width:0}.track strong{display:block;font:1.18rem 'Playfair Display';white-space:normal}.track small{display:block;color:#cdbac6;font-size:.78rem;margin-top:5px}
+.play{width:49px;height:49px;border:0;border-radius:50%;background:var(--pink);color:#2c1b26;font-size:1.1rem;cursor:pointer;box-shadow:0 0 0 7px #e8a5b817;flex:0 0 49px}
+.visualizer{height:38px;display:flex;align-items:center;justify-content:center;gap:4px;margin:17px 0 9px}.visualizer i{display:block;width:4px;height:8px;border-radius:5px;background:#e9a5b9;opacity:.75;transition:height .2s}.music-card.playing .visualizer i{animation:wave .75s ease-in-out infinite alternate}.visualizer i:nth-child(3n){animation-delay:.2s}.visualizer i:nth-child(4n){animation-delay:.4s}@keyframes wave{to{height:30px;opacity:1}}
+.time-row{display:flex;align-items:center;gap:10px;color:#cdbac6;font-size:.7rem}.time-row input{flex:1;accent-color:var(--pink);height:3px;cursor:pointer}
+.music-note{color:#bba8b5;font-size:.73rem;line-height:1.6;margin:13px 0 0}.music-error{color:#ffc7d6;font-size:.76rem;display:none;margin-top:8px}
+.phrase-box{text-align:center}.phrase-icon{font-size:1.8rem;margin-bottom:8px}.phrase-text{min-height:72px;display:grid;place-items:center;color:#fff0f3;font:italic clamp(1.25rem,4vw,1.65rem)/1.5 'Playfair Display';padding:5px 0 15px}
+.game{text-align:center}.game p,.subtext{color:var(--muted);line-height:1.7}.game-board{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:330px;margin:23px auto}.heart-tile{aspect-ratio:1;border-radius:17px;border:1px solid #e8a5b83d;background:#ffffff09;color:#e8a5b8;font-size:1.8rem;cursor:pointer;transition:.2s}.heart-tile:hover{background:#e8a5b81a;transform:scale(1.03)}.heart-tile.found{background:#e8a5b829;border-color:#e8a5b8;color:#ffe1e9}.game-result{min-height:45px;color:#ffe4eb;font:italic 1.15rem 'Playfair Display';line-height:1.5}
+.envelope-area{text-align:center}.envelope{width:128px;height:90px;margin:24px auto 16px;position:relative;background:#c77f99;border-radius:7px;cursor:pointer;box-shadow:0 14px 35px #0004;transition:.25s}.envelope:hover{transform:translateY(-4px)}.envelope:before{content:"";position:absolute;inset:0;background:#efb4c6;clip-path:polygon(0 0,50% 57%,100% 0)}.envelope:after{content:"♥";position:absolute;left:calc(50% - 10px);top:34px;color:#80445e;font-size:20px}
+.secret{display:none;text-align:left;background:#fff2ed;color:#45313d;padding:22px;border-radius:16px;line-height:1.85;margin:17px auto 0;max-width:510px;animation:rise .4s ease}.secret.show{display:block}.secret p{margin:0 0 12px}
+footer{text-align:center;color:#9e8d99;font-size:.76rem;padding:34px 0 45px;line-height:1.8}footer b{color:var(--pink);font-weight:400}footer .brand{color:#e8a5b8;letter-spacing:.06em}
+.heart-float{position:fixed;bottom:-30px;color:var(--pink);pointer-events:none;z-index:9;animation:float 4s linear forwards}@keyframes float{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+@media(max-width:520px){.hero{min-height:94svh}.a{left:4%}.b{right:5%}.card{border-radius:21px}.music-card{padding:17px}.cover{width:60px;height:60px;flex-basis:60px}.track strong{font-size:1.05rem}.play{width:45px;height:45px;flex-basis:45px}}
+</style>
+</head>
+<body>
+<div class="noise"></div>
+<header class="hero">
+ <span class="star a">✧</span><span class="star b">♡</span><span class="star c">✦</span><span class="star d">✧</span>
+ <div class="hero-inner">
+  <div class="eyebrow">um pequeno presente, feito com carinho</div>
+  <h1>Eduarda <span>Lucena</span></h1>
+  <p class="lead">Algumas pessoas merecem ser lembradas.<br>E hoje eu quis fazer algo diferente para você.</p>
+  <button class="btn" id="enter">Abrir meu presente&nbsp; ♡</button>
+  <span class="hint">feito especialmente para você</span>
+ </div>
+</header>
+<main id="content">
+ <section><article class="card letter">
+  <div class="section-label">uma mensagem de Thalysson</div><h2>Oi, Duda. <span style="color:var(--pink)">♡</span></h2>
+  <p>Talvez você nem imagine, mas algumas das nossas conversas acabaram se tornando pequenos momentos especiais nos meus dias.</p>
+  <p>Gosto do seu jeito, das brincadeiras e das conversas que fazem a madrugada passar mais rápido.</p>
+  <p>Mesmo sem estar sempre por perto, existem pessoas que a gente lembra com carinho. E você é uma delas.</p>
+  <p>Não precisa de uma ocasião especial para demonstrar isso. Só queria te arrancar um sorriso e deixar registrado esse carinho.</p>
+  <div class="signature">Com carinho, Thalysson.</div>
+ </article></section>
+
+ <section><div class="card">
+  <div class="section-label">aperte o play, se quiser</div><h2>Uma música para você</h2>
+  <p class="subtext">Escolhi essa porque achei que combinava com a lembrança que queria deixar por aqui. ♡</p>
+  <div class="music-card" id="musicCard">
+   <div class="music-top">
+    <div class="cover" aria-hidden="true"></div>
+    <div class="track"><strong>Não Olhe Assim</strong><small>Leandro &amp; Leonardo</small></div>
+    <button class="play" id="play" aria-label="Reproduzir música">▶</button>
+   </div>
+   <div class="visualizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+   <div class="time-row"><span id="current">0:00</span><input id="seek" type="range" min="0" max="100" value="0" aria-label="Progresso da música"><span id="duration">0:00</span></div>
+   <audio id="audio" preload="metadata">
+    <!-- Coloque seu arquivo de áudio nesta pasta e ajuste o caminho abaixo. Exemplo: audio/nao-olhe-assim.mp3 -->
+    <source src="audio/nao-olhe-assim.mp3" type="audio/mpeg">
+    Seu navegador não suporta áudio HTML5.
+   </audio>
+   <p class="music-note">Uma música escolhida com carinho. Toque no play para ouvir.</p>
+   <p class="music-error" id="audioError">Ainda não encontrei o arquivo de áudio. Coloque sua música em <b>audio/nao-olhe-assim.mp3</b> ou altere o caminho no código.</p>
+  </div>
+ </div></section>
+
+ <section><div class="card phrase-box">
+  <div class="section-label">um recadinho aleatório</div><div class="phrase-icon">✧</div>
+  <h2>Uma coisinha pra você</h2>
+  <p class="subtext">Clique e descubra uma mensagem que escolhi especialmente para você.</p>
+  <div class="phrase-text" id="phrase" aria-live="polite">Às vezes, um pequeno carinho consegue transformar o dia. ♡</div>
+  <button class="btn" id="phraseBtn">Quero um recadinho ✨</button>
+ </div></section>
+
+ <section><div class="card game">
+  <div class="section-label">um mini desafio</div><h2>Encontre os 3 corações</h2>
+  <p>Escondi três coraçõezinhos por aqui. Toque nos quadradinhos e tente encontrar todos. ♡</p>
+  <div class="game-board" id="board"></div>
+  <div class="game-result" id="gameResult" aria-live="polite">Será que você encontra os três?</div>
+  <button class="btn outline" id="resetGame">Jogar novamente</button>
+ </div></section>
+
+ <section><div class="card envelope-area">
+  <div class="section-label">antes de ir...</div><h2>Uma última coisinha</h2>
+  <p class="subtext">Tem uma pequena mensagem guardada aqui.</p>
+  <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Abrir cartinha"></div>
+  <button class="btn outline" id="open">Abrir cartinha</button>
+  <div class="secret" id="secret">
+   <p>Que nunca faltem motivos para você sorrir, coragem para correr atrás dos seus sonhos e pessoas que façam bem ao seu coração.</p>
+   <p>E se esse presentinho conseguiu deixar seu dia um pouquinho mais bonito, então já valeu a pena. ❤️</p>
+   <p style="text-align:right;font:italic 1.2rem 'Playfair Display';margin:15px 0 0">— Thalysson</p>
+  </div>
+ </div></section>
+ <footer>feito com cuidado e um pouquinho de coragem <b>♥</b><br><span class="brand">Desenvolvido por Thalysson Ribeiro, com ThalyXbr</span></footer>
+</main>
+<script>
+const content=document.getElementById('content');
+document.getElementById('enter').addEventListener('click',()=>{content.scrollIntoView({behavior:'smooth'});makeHearts(7);});
+
+// MUSIC: keep the audio file in /audio/nao-olhe-assim.mp3, or change the source path above.
+const audio=document.getElementById('audio'), play=document.getElementById('play'), musicCard=document.getElementById('musicCard');
+const seek=document.getElementById('seek'), current=document.getElementById('current'), duration=document.getElementById('duration'), audioError=document.getElementById('audioError');
+const fmt=t=>{if(!Number.isFinite(t))return '0:00';return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')};
+play.addEventListener('click',async()=>{
+ if(audio.paused){
+  try{await audio.play();audioError.style.display='none';}
+  catch(e){audioError.style.display='block';}
+ }else audio.pause();
+});
+audio.addEventListener('play',()=>{play.textContent='Ⅱ';play.setAttribute('aria-label','Pausar música');musicCard.classList.add('playing')});
+audio.addEventListener('pause',()=>{play.textContent='▶';play.setAttribute('aria-label','Reproduzir música');musicCard.classList.remove('playing')});
+audio.addEventListener('loadedmetadata',()=>{duration.textContent=fmt(audio.duration);seek.max=Math.floor(audio.duration||0)});
+audio.addEventListener('timeupdate',()=>{current.textContent=fmt(audio.currentTime);if(!seek.matches(':active'))seek.value=Math.floor(audio.currentTime)});
+audio.addEventListener('ended',()=>{seek.value=0;});
+audio.addEventListener('error',()=>{audioError.style.display='block'});
+seek.addEventListener('input',()=>{if(Number.isFinite(audio.duration))audio.currentTime=Number(seek.value)});
+
+// Rotating, affectionate notes.
+const messages=[
+ "Espero que hoje aconteça alguma coisa bonita com você. Você merece. ❤️",
+ "Seu sorriso tem um jeito especial de deixar tudo mais leve.",
+ "Que a vida seja gentil com seus planos e com seu coração.",
+ "Só passando pra deixar um lembrete: você é alguém especial.",
+ "Tem conversa que a gente termina, mas continua lembrando com um sorriso.",
+ "Sem pressa. As coisas bonitas também sabem encontrar seu tempo. ✨",
+ "Que nunca faltem motivos para você sorrir, Duda. ♡",
+ "Às vezes, a distância não impede alguém de lembrar da gente com carinho."
+];
+let last=-1;
+document.getElementById('phraseBtn').addEventListener('click',()=>{
+ let n;do{n=Math.floor(Math.random()*messages.length)}while(n===last);last=n;
+ document.getElementById('phrase').textContent=messages[n];makeHearts(5);
+});
+
+// Mini game: find all three hidden hearts. Positions are shuffled each round.
+const board=document.getElementById('board'), result=document.getElementById('gameResult');
+let targets=new Set(),found=new Set();
+function startGame(){
+ board.innerHTML='';found=new Set();targets=new Set();
+ while(targets.size<3)targets.add(Math.floor(Math.random()*9));
+ result.textContent='Será que você encontra os três?';
+ for(let i=0;i<9;i++){
+  const b=document.createElement('button');b.className='heart-tile';b.type='button';b.textContent='✧';b.setAttribute('aria-label','Quadradinho misterioso');
+  b.addEventListener('click',()=>{
+   if(b.disabled)return;b.disabled=true;
+   if(targets.has(i)){b.textContent='♥';b.classList.add('found');found.add(i);result.textContent=found.size===3?'Você encontrou todos! Que seu dia seja cheio de coisas boas. ❤️':`Encontrou um! Faltam ${3-found.size}. ♡`;if(found.size===3)makeHearts(12);}
+   else{b.textContent='·';b.style.color='#8e7b89';result.textContent='Esse não era... continue procurando!';}
+  });
+  board.appendChild(b);
+ }
+}
+document.getElementById('resetGame').addEventListener('click',startGame);startGame();
+
+function toggleSecret(){
+ const secret=document.getElementById('secret');secret.classList.toggle('show');
+ document.getElementById('open').textContent=secret.classList.contains('show')?'Fechar cartinha':'Abrir cartinha';
+ if(secret.classList.contains('show')){secret.scrollIntoView({behavior:'smooth',block:'center'});makeHearts(8);}
+}
+document.getElementById('open').addEventListener('click',toggleSecret);
+document.getElementById('envelope').addEventListener('click',toggleSecret);
+document.getElementById('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleSecret();}});
+function makeHearts(n){for(let i=0;i<n;i++){const el=document.createElement('span');el.className='heart-float';el.textContent=Math.random()>.5?'♡':'♥';el.style.left=(Math.random()*90+5)+'vw';el.style.fontSize=(14+Math.random()*17)+'px';el.style.animationDuration=(3+Math.random()*2)+'s';document.body.appendChild(el);setTimeout(()=>el.remove(),5200);}}
+
+// OPTIONAL VISIT ANALYTICS:
+// Create a free site at https://www.goatcounter.com, then uncomment the script below
+// and replace YOUR_CODE with the code shown in your GoatCounter dashboard.
+// This counts page views; it does not reliably prove who visited or identify Eduarda.
+// <script data-goatcounter="https://YOUR_CODE.goatcounter.com/count" async src="//gc.zgo.at/count.js"><\/script>
+</script>
+</body>
+</html>
